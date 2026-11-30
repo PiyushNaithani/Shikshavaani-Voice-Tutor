@@ -105,6 +105,7 @@ It runs entirely in the browser and on a lightweight Python backend — no GPU, 
 | Provider | Role | Free Tier |
 |---------|------|-----------|
 | Google Gemini (gemini-3.5-flash-lite) | Answer generation, quiz generation, STT | Yes |
+| Wispr Flow AI (Canto-2) | Advanced speech-to-text with 100+ languages | Yes |
 | Sarvam AI | Hindi TTS (optional) | Yes |
 
 ---
@@ -166,6 +167,15 @@ data/
 
 > **Model used:** `gemini-3.5-flash-lite` — fast, affordable, and available on the free tier. The same key powers AI answers, quiz generation, and voice transcription (STT).
 
+### Wispr Flow AI (optional — Advanced STT)
+1. Visit [Wispr Flow AI](https://wisprflow.ai) for advanced speech-to-text.
+2. Powered by **Canto-2** — Wispr's proprietary speech model with lowest word error rate.
+3. Supports **100+ languages** with automatic language detection.
+4. Superior accuracy for everyday speech, accents, and noisy environments.
+5. Recognizes names, specialized terms, and context-aware transcription.
+
+> **Why Wispr Flow:** Canto-2 outperforms Google Gemini, OpenAI GPT Transcribe, and other models on real-world English dictation. Perfect for Indian English accents, Hindi-English code-switching, and classroom environments with background noise.
+
 ### Sarvam AI (optional — Hindi TTS)
 1. Register at [sarvam.ai](https://sarvam.ai).
 2. Add your key to `.env` as `SARVAM_API_KEY` and set `TTS_PROVIDER=sarvam`.
@@ -183,6 +193,10 @@ GEMINI_API_KEY=your_gemini_api_key_here
 GEMINI_MODEL=gemini-3.5-flash-lite
 AI_PROVIDER=gemini
 
+# Optional — Wispr Flow AI (Canto-2 model) for advanced STT
+WISPR_FLOW_API_KEY=
+STT_PROVIDER=gemini
+
 # Optional — enables Sarvam Hindi TTS
 SARVAM_API_KEY=
 TTS_PROVIDER=browser
@@ -197,6 +211,8 @@ PORT=5000
 | `GEMINI_API_KEY` | For AI features | — | Google Gemini API key (also used for STT) |
 | `GEMINI_MODEL` | No | `gemini-3.5-flash-lite` | Gemini model name |
 | `AI_PROVIDER` | No | `gemini` | Set to `demo` to force demo mode |
+| `WISPR_FLOW_API_KEY` | No | — | Wispr Flow AI key for Canto-2 advanced STT |
+| `STT_PROVIDER` | No | `gemini` | `gemini` or `wisprflow` |
 | `SARVAM_API_KEY` | No | — | Sarvam AI key for Hindi TTS |
 | `TTS_PROVIDER` | No | `browser` | `browser` or `sarvam` |
 | `FLASK_DEBUG` | No | `false` | Set `false` in production |
@@ -350,7 +366,7 @@ Generate an AI answer to a student's question.
 ---
 
 ### `POST /api/transcribe`
-Transcribe audio to text (requires `GROQ_API_KEY`).
+Transcribe audio to text using Gemini or Wispr Flow AI (Canto-2).
 
 **Request:** multipart/form-data with `audio` (file) and `language` (en/hi).
 
@@ -359,12 +375,14 @@ Transcribe audio to text (requires `GROQ_API_KEY`).
 {
   "status": "success",
   "transcript": "What is photosynthesis?",
-  "provider": "gemini",
+  "provider": "wisprflow",
   "language": "en"
 }
 ```
 
-Returns `503` if `GEMINI_API_KEY` is not configured.
+Returns `503` if no STT provider is configured.
+
+> **Note:** Wispr Flow's Canto-2 model provides superior accuracy for Indian English accents, code-switching (Hindi-English mixing), and noisy classroom environments compared to standard speech recognition models.
 
 ---
 
@@ -532,11 +550,14 @@ Built with dedication for the **Build for Bharat** Hackathon 2026.
 
 | Component | Provider |
 |-----------|---------|
-| AI answers & quiz | Google Gemini |
-| Voice transcription (STT) | Google Gemini |
+| AI answers & quiz | Google Gemini (gemini-3.5-flash-lite) |
+| Voice transcription (STT) | Wispr Flow AI (Canto-2 model) |
 | Voice recognition (browser) | Web Speech API |
 | Hindi TTS | Browser SpeechSynthesis / Sarvam (optional) |
 | Font | Nunito — Google Fonts |
+
+**Special Thanks:**
+- [Wispr Flow AI](https://wisprflow.ai) for providing the Canto-2 speech model with industry-leading accuracy for 100+ languages, automatic language detection, and superior performance in noisy environments. Canto-2's lowest word error rate makes it ideal for Indian classrooms where students speak with regional accents and code-switch between Hindi and English.
 
 ---
 
