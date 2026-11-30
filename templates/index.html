@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ShikshaVaani – AI-powered voice-first learning assistant for Indian school students." />
+  <meta name="theme-color" content="#3157c8" />
+  <title>ShikshaVaani | Your Voice. Your Classroom.</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  <!-- Font preconnect for faster load on slow connections -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     LANDING PAGE  (#page-landing)
+══════════════════════════════════════════ -->
+<div id="page-landing" class="page active">
+
+  <nav class="nav">
+    <div class="nav-brand">
+      <span class="brand-icon">🎓</span>
+      <span class="brand-name">ShikshaVaani</span>
+    </div>
+    <div class="nav-right">
+      <div class="lang-toggle" role="group" aria-label="Language selection">
+        <button class="lang-btn active" data-lang="en" onclick="setLandingLang('en')">English</button>
+        <button class="lang-btn"        data-lang="hi" onclick="setLandingLang('hi')">हिन्दी</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="landing-main">
+
+    <section class="hero">
+      <div class="hero-badge">🇮🇳 Made for Bharat</div>
+      <h1 class="hero-title" id="hero-title">Your Voice.<br/><span class="accent">Your Classroom.</span></h1>
+      <p class="hero-sub" id="hero-sub">Ask any question in Hindi or English and get a simple, friendly answer — just like talking to your teacher.</p>
+      <button class="btn-primary btn-large" onclick="goToApp()" id="cta-btn">🚀 Start Learning</button>
+      <p class="hero-note" id="hero-note">Free · No login needed · Works on any device</p>
+    </section>
+
+    <section class="features" aria-label="Features">
+      <div class="feature-pill">🎤 <span id="f1">Voice Questions</span></div>
+      <div class="feature-pill">🤖 <span id="f2">AI Answers</span></div>
+      <div class="feature-pill">🔊 <span id="f3">Listen Aloud</span></div>
+      <div class="feature-pill">📝 <span id="f4">Quick Quiz</span></div>
+      <div class="feature-pill">🌐 <span id="f5">Hindi &amp; English</span></div>
+    </section>
+
+    <section class="how-section">
+      <h2 id="how-title">How it works</h2>
+      <div class="how-steps">
+        <div class="how-step">
+          <div class="step-num">1</div>
+          <div class="step-icon">🏫</div>
+          <h3 id="s1h">Choose Your Class</h3>
+          <p id="s1p">Select your class and subject to get age-appropriate answers.</p>
+        </div>
+        <div class="how-step">
+          <div class="step-num">2</div>
+          <div class="step-icon">🎙️</div>
+          <h3 id="s2h">Ask a Question</h3>
+          <p id="s2p">Tap the microphone and speak your question in Hindi or English.</p>
+        </div>
+        <div class="how-step">
+          <div class="step-num">3</div>
+          <div class="step-icon">🧠</div>
+          <h3 id="s3h">Get a Clear Answer</h3>
+          <p id="s3p">Our AI explains it simply — with examples you can relate to.</p>
+        </div>
+        <div class="how-step">
+          <div class="step-num">4</div>
+          <div class="step-icon">📝</div>
+          <h3 id="s4h">Test Your Knowledge</h3>
+          <p id="s4p">Take a short quiz to see how much you have learnt.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="subjects-preview">
+      <h2 id="subj-title">Subjects you can explore</h2>
+      <div class="subj-grid">
+        <div class="subj-card" style="--c:#3b82f6">🔬<span>Science</span></div>
+        <div class="subj-card" style="--c:#8b5cf6">➗<span>Mathematics</span></div>
+        <div class="subj-card" style="--c:#10b981">📖<span>English</span></div>
+        <div class="subj-card" style="--c:#f59e0b">🌱<span>EVS</span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="landing-footer">
+    <p>ShikshaVaani &copy; 2026 &nbsp;·&nbsp; Built for the <strong>Build for Bharat</strong> Hackathon</p>
+    <p id="footer-sub">Making quality education accessible to every child in India.</p>
+  </footer>
+
+</div><!-- /#page-landing -->
+
+
+<!-- ══════════════════════════════════════════
+     APP PAGE  (#page-app)
+══════════════════════════════════════════ -->
+<div id="page-app" class="page">
+
+  <nav class="app-nav">
+    <button class="back-btn" onclick="goToLanding()" aria-label="Back to home">&#8592; <span id="back-label">Home</span></button>
+    <div class="app-brand"><span>🎓</span> ShikshaVaani</div>
+    <div class="app-nav-right">
+      <div class="lang-toggle small" role="group" aria-label="Language">
+        <button class="lang-btn active" data-lang="en" onclick="setAppLang('en')" id="app-lang-en">EN</button>
+        <button class="lang-btn"        data-lang="hi" onclick="setAppLang('hi')" id="app-lang-hi">हिं</button>
+      </div>
+      <span class="demo-badge" id="demo-badge" style="display:none">Demo Mode</span>
+    </div>
+  </nav>
+
+  <div class="app-layout">
+
+    <!-- LEFT: Setup panel -->
+    <aside class="setup-panel" id="setup-panel">
+
+      <div class="setup-block">
+        <h3 class="setup-label" id="lbl-class">📚 Your Class</h3>
+        <div class="class-grid" id="class-grid"></div>
+      </div>
+
+      <div class="setup-block">
+        <h3 class="setup-label" id="lbl-subject">📗 Subject</h3>
+        <div class="subject-list" id="subject-list"></div>
+      </div>
+
+      <div class="setup-block" id="topic-block">
+        <h3 class="setup-label" id="lbl-topic">📌 Topic</h3>
+        <div class="topic-list" id="topic-list">
+          <p class="muted" id="topic-placeholder">Select a class and subject first.</p>
+        </div>
+      </div>
+
+      <div class="selection-summary" id="selection-summary">
+        <span id="sum-class">Class 5</span>
+        <span class="sum-sep">·</span>
+        <span id="sum-subject">Science</span>
+        <span class="sum-sep">·</span>
+        <span id="sum-lang">English</span>
+      </div>
+
+    </aside>
+
+    <!-- RIGHT: Learning panel -->
+    <main class="learn-panel">
+
+      <!-- Topic header -->
+      <div class="topic-header" id="topic-header">
+        <div class="topic-header-icon" id="topic-icon">🔬</div>
+        <div>
+          <h2 id="topic-name">Select a topic to begin</h2>
+          <p id="topic-summary" class="muted">Choose your class, subject and topic from the left panel.</p>
+        </div>
+      </div>
+
+      <!-- Sample question chips -->
+      <div class="sample-questions" id="sample-questions" aria-label="Sample questions"></div>
+
+      <!-- Voice card -->
+      <div class="voice-card" id="voice-card">
+
+        <div class="voice-card-head">
+          <span class="assistant-avatar">🤖</span>
+          <div>
+            <h3 id="vc-title">Ask ShikshaVaani</h3>
+            <p class="muted" id="vc-sub">Tap the mic and speak your question.</p>
+          </div>
+        </div>
+
+        <!-- Status bar -->
+        <div class="status-bar" id="status-bar" role="status" aria-live="polite">
+          <span class="status-dot ready" id="status-dot"></span>
+          <span id="status-text">Ready to learn</span>
+        </div>
+
+        <!-- Mic button -->
+        <div class="mic-area">
+          <button class="mic-btn" id="mic-btn" aria-label="Start listening" onclick="toggleMic()">
+            <span class="mic-icon" id="mic-icon">🎙️</span>
+            <div class="mic-rings" id="mic-rings"></div>
+          </button>
+          <p class="mic-hint" id="mic-hint">Tap and speak</p>
+        </div>
+
+        <!-- Question box -->
+        <div class="qa-box question-box" id="question-box">
+          <div class="qa-label">
+            <span>❓</span> <span id="q-label">Your question</span>
+          </div>
+          <div
+            id="question-text"
+            class="qa-text editable"
+            contenteditable="true"
+            spellcheck="false"
+            aria-label="Recognized question — you can edit this"
+            data-placeholder="Your question will appear here…"
+          ></div>
+          <div class="qa-actions">
+            <button class="btn-ghost btn-sm" id="clear-q-btn" onclick="clearQuestion()" style="display:none">✕ Clear</button>
+            <button class="btn-primary btn-sm" id="submit-btn" onclick="submitQuestion()" style="display:none">
+              <span id="submit-label">Ask</span> →
+            </button>
+          </div>
+        </div>
+
+        <!-- Loading -->
+        <div class="loading" id="loading" aria-live="polite" style="display:none">
+          <div class="loading-head">
+            <div class="dot-pulse"><span></span><span></span><span></span></div>
+            <span id="loading-text">Thinking…</span>
+          </div>
+          <div class="loading-skeleton" aria-hidden="true">
+            <span class="skel-line w-90"></span>
+            <span class="skel-line w-75"></span>
+            <span class="skel-line w-60"></span>
+          </div>
+        </div>
+
+        <!-- Hindi voice notice banner (shown only when no hi-IN voice pack found) -->
+        <div id="hindi-voice-notice" class="hindi-notice" style="display:none" role="status">
+          <div class="hindi-notice-body">
+            <span class="hindi-notice-icon">🔊</span>
+            <div class="hindi-notice-text">
+              <strong>हिंदी आवाज़ पैक नहीं मिला</strong><br>
+              <span id="hindi-notice-detail"></span>
+            </div>
+            <button class="hindi-notice-close" onclick="dismissHindiNotice()" aria-label="Dismiss">✕</button>
+          </div>
+        </div>
+
+        <!-- Answer box -->
+        <div class="qa-box answer-box" id="answer-box" style="display:none">
+          <div class="qa-label">
+            <span>💡</span> <span id="a-label">ShikshaVaani's answer</span>
+            <span class="mode-tag" id="mode-tag"></span>
+          </div>
+          <div id="answer-text" class="qa-text answer-text"></div>
+          <div class="answer-actions">
+            <button class="btn-icon" id="speak-btn"    onclick="speakAnswer()"   aria-label="Read answer aloud">🔊 <span id="speak-label">Listen</span></button>
+            <button class="btn-icon" id="stop-btn"     onclick="stopSpeaking()"  aria-label="Stop speaking"   style="display:none">⏹ <span id="stop-label">Stop</span></button>
+            <button class="btn-icon" id="replay-btn"   onclick="speakAnswer()"   aria-label="Replay"          style="display:none">🔁 <span id="replay-label">Replay</span></button>
+            <select id="voice-select" class="voice-select" onchange="onVoiceChange(this)" aria-label="Select voice" title="Choose voice"></select>
+            <button class="btn-icon" id="copy-answer-btn" onclick="copyAnswer()" aria-label="Copy answer">📋 <span id="copy-label">Copy</span></button>
+            <button class="btn-icon" id="followup-btn" onclick="startFollowUp()" aria-label="Ask follow-up">💬 <span id="followup-label">Follow-up</span></button>
+          </div>
+        </div>
+
+        <!-- Error box -->
+        <div class="error-box" id="error-box" style="display:none" role="alert">
+          <span>⚠️</span>
+          <span id="error-text"></span>
+          <button class="btn-ghost btn-sm" onclick="clearError()">Dismiss</button>
+        </div>
+
+        <!-- Quiz trigger -->
+        <div class="quiz-trigger" id="quiz-trigger" style="display:none">
+          <button class="btn-quiz" onclick="startQuiz()">
+            📝 <span id="quiz-trigger-label">Test My Knowledge</span>
+          </button>
+        </div>
+
+      </div><!-- /.voice-card -->
+
+      <!-- Quiz panel -->
+      <div class="quiz-panel" id="quiz-panel" style="display:none">
+
+        <div class="quiz-header">
+          <h3 id="quiz-title">📝 Quick Quiz</h3>
+          <button class="btn-ghost btn-sm" onclick="closeQuiz()">✕ <span id="close-quiz-label">Close</span></button>
+        </div>
+
+        <div id="quiz-loading" class="quiz-loading" style="display:none">
+          <div class="dot-pulse center"><span></span><span></span><span></span></div>
+          <div class="loading-skeleton" aria-hidden="true">
+            <span class="skel-line w-90"></span>
+            <span class="skel-line w-75"></span>
+            <span class="skel-line w-85"></span>
+          </div>
+        </div>
+
+        <div id="quiz-questions"></div>
+
+        <div class="quiz-result" id="quiz-result" style="display:none">
+          <div class="result-emoji" id="result-emoji">🎉</div>
+          <h3 id="result-score"></h3>
+          <p id="result-msg"></p>
+          <button class="btn-primary btn-sm" onclick="retryQuiz()" id="retry-quiz-label">Try Again</button>
+        </div>
+
+      </div><!-- /.quiz-panel -->
+
+    </main><!-- /.learn-panel -->
+
+  </div><!-- /.app-layout -->
+
+</div><!-- /#page-app -->
+
+<!-- Toast notification -->
+<div class="toast" id="toast" role="alert" aria-live="assertive"></div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</body>
+</html>

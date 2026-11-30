@@ -1,0 +1,44 @@
+# ── ShikshaVaani – .dockerignore ─────────────────────────────────────────────
+# Files listed here are excluded from the Docker build context.
+# This keeps images small, builds fast, and prevents secrets leaking in.
+
+# ── Secrets ──────────────────────────────────────────────────────────────────
+.env
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Python bytecode ───────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Version control ───────────────────────────────────────────────────────────
+.git/
+.gitignore
+
+# ── IDE & editor artefacts ────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS artefacts ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Temporary / build artefacts ───────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+
+# ── Dev-only scripts (not needed inside the container) ───────────────────────
+start.ps1
+
+# ── Documentation (not needed at runtime) ────────────────────────────────────
+README.md

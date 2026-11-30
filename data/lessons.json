@@ -1,0 +1,686 @@
+{
+  "subjects": [
+    {
+      "id": "science",
+      "name_en": "Science",
+      "name_hi": "विज्ञान",
+      "icon": "🔬",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "mathematics",
+      "name_en": "Mathematics",
+      "name_hi": "गणित",
+      "icon": "➗",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "english",
+      "name_en": "English",
+      "name_hi": "अंग्रेज़ी",
+      "icon": "📖",
+      "color": "#10b981"
+    },
+    {
+      "id": "evs",
+      "name_en": "Environmental Studies",
+      "name_hi": "पर्यावरण अध्ययन",
+      "icon": "🌱",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "social_studies",
+      "name_en": "Social Studies",
+      "name_hi": "सामाजिक अध्ययन",
+      "icon": "🌍",
+      "color": "#ef4444"
+    },
+    {
+      "id": "general",
+      "name_en": "General Knowledge",
+      "name_hi": "सामान्य ज्ञान",
+      "icon": "💡",
+      "color": "#6366f1"
+    }
+  ],
+
+  "topics": {
+    "science": {
+      "3": [
+        {
+          "id": "plants",
+          "name_en": "Plants Around Us",
+          "name_hi": "हमारे आसपास के पौधे",
+          "summary_en": "Learn about different types of plants, their parts and how they grow.",
+          "summary_hi": "विभिन्न प्रकार के पौधों, उनके भागों और वे कैसे बढ़ते हैं, इसके बारे में जानें।",
+          "sample_questions_en": ["What do plants need to grow?", "What are the parts of a plant?", "How do plants make food?"],
+          "sample_questions_hi": ["पौधों को बढ़ने के लिए क्या चाहिए?", "पौधे के कौन-कौन से भाग होते हैं?", "पौधे खाना कैसे बनाते हैं?"]
+        },
+        {
+          "id": "animals",
+          "name_en": "Animals Around Us",
+          "name_hi": "हमारे आसपास के जानवर",
+          "summary_en": "Explore domestic and wild animals, what they eat and where they live.",
+          "summary_hi": "पालतू और जंगली जानवरों के बारे में जानें — वे क्या खाते हैं और कहाँ रहते हैं।",
+          "sample_questions_en": ["What is a domestic animal?", "What do cows eat?", "Which animals live in forests?"],
+          "sample_questions_hi": ["पालतू जानवर क्या होते हैं?", "गाय क्या खाती है?", "जंगल में कौन से जानवर रहते हैं?"]
+        },
+        {
+          "id": "water",
+          "name_en": "Water",
+          "name_hi": "पानी",
+          "summary_en": "Understand where water comes from and why it is important.",
+          "summary_hi": "समझें कि पानी कहाँ से आता है और यह क्यों जरूरी है।",
+          "sample_questions_en": ["Where does rain come from?", "Why do we need water?", "What is the water cycle?"],
+          "sample_questions_hi": ["बारिश कहाँ से आती है?", "हमें पानी की ज़रूरत क्यों है?", "जल चक्र क्या है?"]
+        }
+      ],
+      "4": [
+        {
+          "id": "food",
+          "name_en": "Food and Nutrition",
+          "name_hi": "भोजन और पोषण",
+          "summary_en": "Learn about different food groups and why a balanced diet is important.",
+          "summary_hi": "विभिन्न खाद्य समूहों और संतुलित आहार के महत्व के बारे में जानें।",
+          "sample_questions_en": ["What is a balanced diet?", "Why do we need vitamins?", "What food gives us energy?"],
+          "sample_questions_hi": ["संतुलित आहार क्या है?", "हमें विटामिन की ज़रूरत क्यों है?", "कौन सा खाना हमें ऊर्जा देता है?"]
+        },
+        {
+          "id": "rocks_soil",
+          "name_en": "Rocks and Soil",
+          "name_hi": "चट्टानें और मिट्टी",
+          "summary_en": "Discover different types of rocks and soil and their uses.",
+          "summary_hi": "विभिन्न प्रकार की चट्टानों और मिट्टी और उनके उपयोगों की खोज करें।",
+          "sample_questions_en": ["What are the types of rocks?", "Why is soil important for plants?", "What is sand made of?"],
+          "sample_questions_hi": ["चट्टानें कितने प्रकार की होती हैं?", "मिट्टी पौधों के लिए क्यों जरूरी है?", "रेत किससे बनती है?"]
+        },
+        {
+          "id": "light_shadow",
+          "name_en": "Light and Shadow",
+          "name_hi": "प्रकाश और छाया",
+          "summary_en": "Understand how light travels and how shadows are formed.",
+          "summary_hi": "समझें कि प्रकाश कैसे चलता है और छाया कैसे बनती है।",
+          "sample_questions_en": ["How is a shadow formed?", "Why is sunlight important?", "What is reflection of light?"],
+          "sample_questions_hi": ["छाया कैसे बनती है?", "सूरज की रोशनी क्यों जरूरी है?", "प्रकाश का परावर्तन क्या है?"]
+        }
+      ],
+      "5": [
+        {
+          "id": "photosynthesis",
+          "name_en": "Photosynthesis",
+          "name_hi": "प्रकाश संश्लेषण",
+          "summary_en": "Learn how plants make food using sunlight, water and carbon dioxide.",
+          "summary_hi": "जानें कि पौधे सूरज की रोशनी, पानी और कार्बन डाइऑक्साइड से खाना कैसे बनाते हैं।",
+          "sample_questions_en": ["What is photosynthesis?", "What gas do plants release?", "Why are leaves green?"],
+          "sample_questions_hi": ["प्रकाश संश्लेषण क्या है?", "पौधे कौन सी गैस छोड़ते हैं?", "पत्तियाँ हरी क्यों होती हैं?"]
+        },
+        {
+          "id": "human_body",
+          "name_en": "Human Body",
+          "name_hi": "मानव शरीर",
+          "summary_en": "Explore the organs of the human body and their functions.",
+          "summary_hi": "मानव शरीर के अंगों और उनके कार्यों का पता लगाएं।",
+          "sample_questions_en": ["What does the heart do?", "How many bones are in our body?", "What is the function of lungs?"],
+          "sample_questions_hi": ["हृदय क्या करता है?", "हमारे शरीर में कितनी हड्डियाँ हैं?", "फेफड़ों का क्या काम है?"]
+        },
+        {
+          "id": "states_of_matter",
+          "name_en": "States of Matter",
+          "name_hi": "पदार्थ की अवस्थाएँ",
+          "summary_en": "Understand solid, liquid and gas with everyday examples.",
+          "summary_hi": "ठोस, तरल और गैस को रोज़मर्रा के उदाहरणों से समझें।",
+          "sample_questions_en": ["What are the three states of matter?", "Why does ice melt?", "Give examples of gases."],
+          "sample_questions_hi": ["पदार्थ की तीन अवस्थाएँ कौन सी हैं?", "बर्फ क्यों पिघलती है?", "गैस के उदाहरण दो।"]
+        }
+      ],
+      "6": [
+        {
+          "id": "food_digestion",
+          "name_en": "Food and Digestion",
+          "name_hi": "भोजन और पाचन",
+          "summary_en": "How the body breaks down food to get nutrients and energy.",
+          "summary_hi": "शरीर पोषक तत्व और ऊर्जा पाने के लिए भोजन को कैसे पचाता है।",
+          "sample_questions_en": ["What is the digestive system?", "What is the role of saliva?", "Where does digestion begin?"],
+          "sample_questions_hi": ["पाचन तंत्र क्या है?", "लार का क्या काम है?", "पाचन कहाँ से शुरू होता है?"]
+        },
+        {
+          "id": "electricity",
+          "name_en": "Electricity",
+          "name_hi": "बिजली",
+          "summary_en": "Learn about electric circuits, conductors, insulators and safety.",
+          "summary_hi": "विद्युत परिपथ, चालक, कुचालक और सुरक्षा के बारे में जानें।",
+          "sample_questions_en": ["What is a conductor?", "How does a circuit work?", "Why should we not touch live wires?"],
+          "sample_questions_hi": ["चालक क्या होता है?", "विद्युत परिपथ कैसे काम करता है?", "हमें तारों को क्यों नहीं छूना चाहिए?"]
+        },
+        {
+          "id": "water_cycle",
+          "name_en": "Water Cycle",
+          "name_hi": "जल चक्र",
+          "summary_en": "How water moves through nature — evaporation, condensation and rainfall.",
+          "summary_hi": "पानी प्रकृति में कैसे घूमता है — वाष्पीकरण, संघनन और वर्षा।",
+          "sample_questions_en": ["What is evaporation?", "How are clouds formed?", "What is the water cycle?"],
+          "sample_questions_hi": ["वाष्पीकरण क्या है?", "बादल कैसे बनते हैं?", "जल चक्र क्या है?"]
+        }
+      ],
+      "7": [
+        {
+          "id": "nutrition_plants",
+          "name_en": "Nutrition in Plants",
+          "name_hi": "पौधों में पोषण",
+          "summary_en": "How plants get nutrients through photosynthesis and absorption from soil.",
+          "summary_hi": "पौधे प्रकाश संश्लेषण और मिट्टी से अवशोषण के माध्यम से पोषक तत्व कैसे प्राप्त करते हैं।",
+          "sample_questions_en": ["What is a parasite plant?", "How do fungi get food?", "What are insectivorous plants?"],
+          "sample_questions_hi": ["परजीवी पौधा क्या है?", "कवक खाना कैसे प्राप्त करते हैं?", "कीटभक्षी पौधे क्या होते हैं?"]
+        },
+        {
+          "id": "heat",
+          "name_en": "Heat",
+          "name_hi": "ऊष्मा",
+          "summary_en": "Understand temperature, heat transfer and conductors of heat.",
+          "summary_hi": "तापमान, ऊष्मा स्थानांतरण और ऊष्मा के चालकों को समझें।",
+          "sample_questions_en": ["What is temperature?", "How does heat travel?", "What is a thermometer?"],
+          "sample_questions_hi": ["तापमान क्या है?", "ऊष्मा कैसे चलती है?", "थर्मामीटर क्या है?"]
+        },
+        {
+          "id": "light",
+          "name_en": "Light",
+          "name_hi": "प्रकाश",
+          "summary_hi": "प्रकाश के परावर्तन और अपवर्तन को उदाहरणों से समझें।",
+          "summary_en": "Understand reflection and refraction of light with everyday examples.",
+          "sample_questions_en": ["What is reflection?", "Why does a straw look bent in water?", "What is a concave mirror?"],
+          "sample_questions_hi": ["परावर्तन क्या है?", "पानी में स्ट्रॉ मुड़ी हुई क्यों दिखती है?", "अवतल दर्पण क्या है?"]
+        }
+      ],
+      "8": [
+        {
+          "id": "cell",
+          "name_en": "Cell – The Basic Unit of Life",
+          "name_hi": "कोशिका – जीवन की मूल इकाई",
+          "summary_en": "Understand the structure and function of plant and animal cells.",
+          "summary_hi": "पादप और जंतु कोशिकाओं की संरचना और कार्य को समझें।",
+          "sample_questions_en": ["What is a cell?", "What is the difference between plant and animal cells?", "What does the nucleus do?"],
+          "sample_questions_hi": ["कोशिका क्या है?", "पादप और जंतु कोशिका में क्या अंतर है?", "केंद्रक क्या करता है?"]
+        },
+        {
+          "id": "combustion",
+          "name_en": "Combustion and Flame",
+          "name_hi": "दहन और ज्वाला",
+          "summary_en": "Learn what combustion is, types of flames and fire safety.",
+          "summary_hi": "दहन क्या है, ज्वाला के प्रकार और अग्नि सुरक्षा के बारे में जानें।",
+          "sample_questions_en": ["What is combustion?", "What are the conditions for burning?", "Why does a candle flame glow?"],
+          "sample_questions_hi": ["दहन क्या है?", "जलने की शर्तें क्या हैं?", "मोमबत्ती की लौ क्यों चमकती है?"]
+        },
+        {
+          "id": "solar_system",
+          "name_en": "Stars and Solar System",
+          "name_hi": "तारे और सौर मंडल",
+          "summary_en": "Explore the Sun, planets, moons and how they move in space.",
+          "summary_hi": "सूर्य, ग्रहों, चंद्रमाओं और वे अंतरिक्ष में कैसे चलते हैं, इसका अन्वेषण करें।",
+          "sample_questions_en": ["How many planets are in the solar system?", "Why does the Moon shine?", "What is a star?"],
+          "sample_questions_hi": ["सौर मंडल में कितने ग्रह हैं?", "चंद्रमा क्यों चमकता है?", "तारा क्या है?"]
+        }
+      ]
+    },
+
+    "mathematics": {
+      "3": [
+        {
+          "id": "addition_subtraction",
+          "name_en": "Addition and Subtraction",
+          "name_hi": "जोड़ और घटाव",
+          "summary_en": "Adding and subtracting numbers up to 1000 with carrying and borrowing.",
+          "summary_hi": "1000 तक की संख्याओं का जोड़ और घटाव।",
+          "sample_questions_en": ["How do I add 3-digit numbers?", "What is borrowing in subtraction?", "Solve 456 + 328."],
+          "sample_questions_hi": ["3 अंकों की संख्याएँ कैसे जोड़ें?", "घटाव में उधार लेना क्या है?", "456 + 328 हल करो।"]
+        },
+        {
+          "id": "multiplication",
+          "name_en": "Multiplication",
+          "name_hi": "गुणा",
+          "summary_en": "Understand multiplication as repeated addition and learn tables.",
+          "summary_hi": "गुणा को बार-बार जोड़ने के रूप में समझें और पहाड़े सीखें।",
+          "sample_questions_en": ["What is multiplication?", "What is 7 times 8?", "How do I learn tables?"],
+          "sample_questions_hi": ["गुणा क्या है?", "7 गुना 8 कितना है?", "पहाड़े कैसे याद करें?"]
+        },
+        {
+          "id": "shapes",
+          "name_en": "Basic Shapes",
+          "name_hi": "बुनियादी आकार",
+          "summary_en": "Identify and describe circles, squares, triangles and rectangles.",
+          "summary_hi": "वृत्त, वर्ग, त्रिभुज और आयत को पहचानें और वर्णन करें।",
+          "sample_questions_en": ["How many sides does a triangle have?", "What is the difference between a square and a rectangle?", "What shape is a wheel?"],
+          "sample_questions_hi": ["त्रिभुज की कितनी भुजाएँ होती हैं?", "वर्ग और आयत में क्या अंतर है?", "पहिए का आकार क्या है?"]
+        }
+      ],
+      "4": [
+        {
+          "id": "fractions_intro",
+          "name_en": "Introduction to Fractions",
+          "name_hi": "भिन्न का परिचय",
+          "summary_en": "Learn what fractions are with examples like half a chapati or one-fourth of a rupee.",
+          "summary_hi": "भिन्न क्या है — आधी रोटी या एक रुपये का चौथाई जैसे उदाहरणों से सीखें।",
+          "sample_questions_en": ["What is a fraction?", "What is half of 10?", "What is 3/4 of 20?"],
+          "sample_questions_hi": ["भिन्न क्या है?", "10 का आधा कितना है?", "20 का 3/4 कितना है?"]
+        },
+        {
+          "id": "division",
+          "name_en": "Division",
+          "name_hi": "भाग",
+          "summary_en": "Learn division as equal sharing and the relationship with multiplication.",
+          "summary_hi": "भाग को बराबर बाँटने के रूप में सीखें और गुणा से इसका संबंध जानें।",
+          "sample_questions_en": ["What is division?", "How is division related to multiplication?", "What is 48 ÷ 6?"],
+          "sample_questions_hi": ["भाग क्या है?", "भाग और गुणा में क्या संबंध है?", "48 ÷ 6 कितना है?"]
+        },
+        {
+          "id": "measurement",
+          "name_en": "Measurement",
+          "name_hi": "माप",
+          "summary_en": "Measure length, weight and capacity using standard units.",
+          "summary_hi": "मानक इकाइयों का उपयोग करके लंबाई, वजन और क्षमता मापें।",
+          "sample_questions_en": ["How many centimeters are in a meter?", "What unit do we use to measure weight?", "How do we measure water?"],
+          "sample_questions_hi": ["एक मीटर में कितने सेंटीमीटर होते हैं?", "वजन मापने की इकाई क्या है?", "पानी कैसे मापते हैं?"]
+        }
+      ],
+      "5": [
+        {
+          "id": "fractions",
+          "name_en": "Fractions and Decimals",
+          "name_hi": "भिन्न और दशमलव",
+          "summary_en": "Add, subtract and compare fractions; convert fractions to decimals.",
+          "summary_hi": "भिन्नों को जोड़ें, घटाएं और तुलना करें; भिन्नों को दशमलव में बदलें।",
+          "sample_questions_en": ["How do I add fractions with the same denominator?", "What is 1/2 as a decimal?", "How do I compare fractions?"],
+          "sample_questions_hi": ["समान हर वाली भिन्नें कैसे जोड़ें?", "1/2 दशमलव में क्या है?", "भिन्नों की तुलना कैसे करें?"]
+        },
+        {
+          "id": "area_perimeter",
+          "name_en": "Area and Perimeter",
+          "name_hi": "क्षेत्रफल और परिमाप",
+          "summary_en": "Calculate the perimeter and area of squares and rectangles.",
+          "summary_hi": "वर्ग और आयत का परिमाप और क्षेत्रफल निकालें।",
+          "sample_questions_en": ["What is the perimeter of a rectangle 5cm × 3cm?", "What is area?", "How do I find the area of a square?"],
+          "sample_questions_hi": ["5cm × 3cm आयत का परिमाप क्या है?", "क्षेत्रफल क्या है?", "वर्ग का क्षेत्रफल कैसे निकालें?"]
+        },
+        {
+          "id": "unitary_method",
+          "name_en": "Unitary Method",
+          "name_hi": "एकिक नियम",
+          "summary_en": "Find the value of one unit to calculate the value of many units.",
+          "summary_hi": "एक इकाई का मान निकालकर कई इकाइयों का मान निकालें।",
+          "sample_questions_en": ["What is the unitary method?", "If 5 pens cost ₹25, what is the cost of 8 pens?", "How do I solve unitary method problems?"],
+          "sample_questions_hi": ["एकिक नियम क्या है?", "5 कलम ₹25 में आती हैं तो 8 कलम कितने में?", "एकिक नियम के सवाल कैसे हल करें?"]
+        }
+      ],
+      "6": [
+        {
+          "id": "integers",
+          "name_en": "Integers",
+          "name_hi": "पूर्णांक",
+          "summary_en": "Understand positive and negative numbers and operations on them.",
+          "summary_hi": "धनात्मक और ऋणात्मक संख्याओं को समझें और उन पर क्रियाएँ करें।",
+          "sample_questions_en": ["What is a negative number?", "What is -5 + 3?", "How do we use integers in real life?"],
+          "sample_questions_hi": ["ऋणात्मक संख्या क्या है?", "-5 + 3 कितना है?", "हम रोजमर्रा में पूर्णांकों का उपयोग कैसे करते हैं?"]
+        },
+        {
+          "id": "ratio_proportion",
+          "name_en": "Ratio and Proportion",
+          "name_hi": "अनुपात और समानुपात",
+          "summary_en": "Compare quantities using ratios and solve proportion problems.",
+          "summary_hi": "अनुपातों का उपयोग करके मात्राओं की तुलना करें और समानुपात के सवाल हल करें।",
+          "sample_questions_en": ["What is a ratio?", "What is the ratio 15:25 in simplest form?", "What is direct proportion?"],
+          "sample_questions_hi": ["अनुपात क्या है?", "15:25 का सरलतम रूप क्या है?", "प्रत्यक्ष समानुपात क्या है?"]
+        },
+        {
+          "id": "geometry",
+          "name_en": "Basic Geometry",
+          "name_hi": "बुनियादी ज्यामिति",
+          "summary_en": "Understand lines, angles, triangles and their properties.",
+          "summary_hi": "रेखाओं, कोणों, त्रिभुजों और उनके गुणों को समझें।",
+          "sample_questions_en": ["What is an acute angle?", "What are the types of triangles?", "What is a right angle?"],
+          "sample_questions_hi": ["न्यून कोण क्या है?", "त्रिभुज कितने प्रकार के होते हैं?", "समकोण क्या है?"]
+        }
+      ],
+      "7": [
+        {
+          "id": "simple_equations",
+          "name_en": "Simple Equations",
+          "name_hi": "सरल समीकरण",
+          "summary_en": "Solve simple algebraic equations with one unknown.",
+          "summary_hi": "एक अज्ञात वाले सरल बीजगणितीय समीकरण हल करें।",
+          "sample_questions_en": ["What is an equation?", "How do I solve x + 5 = 12?", "What is a variable?"],
+          "sample_questions_hi": ["समीकरण क्या है?", "x + 5 = 12 कैसे हल करें?", "चर (variable) क्या है?"]
+        },
+        {
+          "id": "percentage",
+          "name_en": "Percentage",
+          "name_hi": "प्रतिशत",
+          "summary_en": "Calculate percentages and apply them to real-life problems.",
+          "summary_hi": "प्रतिशत की गणना करें और इसे वास्तविक जीवन की समस्याओं पर लागू करें।",
+          "sample_questions_en": ["What is percentage?", "What is 25% of 200?", "How do I convert a fraction to a percentage?"],
+          "sample_questions_hi": ["प्रतिशत क्या है?", "200 का 25% कितना है?", "भिन्न को प्रतिशत में कैसे बदलें?"]
+        },
+        {
+          "id": "triangles",
+          "name_en": "Properties of Triangles",
+          "name_hi": "त्रिभुज के गुण",
+          "summary_en": "Learn angle sum property, Pythagoras theorem and types of triangles.",
+          "summary_hi": "कोण योग गुण, पाइथागोरस प्रमेय और त्रिभुज के प्रकार सीखें।",
+          "sample_questions_en": ["What is the angle sum property of a triangle?", "What is Pythagoras theorem?", "What is an isosceles triangle?"],
+          "sample_questions_hi": ["त्रिभुज का कोण योग गुण क्या है?", "पाइथागोरस प्रमेय क्या है?", "समद्विबाहु त्रिभुज क्या है?"]
+        }
+      ],
+      "8": [
+        {
+          "id": "linear_equations",
+          "name_en": "Linear Equations in One Variable",
+          "name_hi": "एक चर में रैखिक समीकरण",
+          "summary_en": "Solve linear equations and apply them to word problems.",
+          "summary_hi": "रैखिक समीकरण हल करें और उन्हें शब्द समस्याओं पर लागू करें।",
+          "sample_questions_en": ["How do I solve 2x + 3 = 11?", "What is a linear equation?", "How do I form an equation from a word problem?"],
+          "sample_questions_hi": ["2x + 3 = 11 कैसे हल करें?", "रैखिक समीकरण क्या है?", "शब्द समस्या से समीकरण कैसे बनाएं?"]
+        },
+        {
+          "id": "profit_loss",
+          "name_en": "Profit and Loss",
+          "name_hi": "लाभ और हानि",
+          "summary_en": "Understand cost price, selling price, profit and loss with market examples.",
+          "summary_hi": "लागत मूल्य, विक्रय मूल्य, लाभ और हानि को बाज़ार के उदाहरणों से समझें।",
+          "sample_questions_en": ["What is cost price?", "If CP=₹100 and SP=₹120, what is the profit?", "How do I calculate profit percentage?"],
+          "sample_questions_hi": ["लागत मूल्य क्या है?", "CP=₹100 और SP=₹120 है तो लाभ कितना?", "लाभ प्रतिशत कैसे निकालें?"]
+        },
+        {
+          "id": "quadrilaterals",
+          "name_en": "Quadrilaterals",
+          "name_hi": "चतुर्भुज",
+          "summary_en": "Properties of squares, rectangles, parallelograms and rhombuses.",
+          "summary_hi": "वर्ग, आयत, समांतर चतुर्भुज और समचतुर्भुज के गुण।",
+          "sample_questions_en": ["What is a parallelogram?", "What is the angle sum of a quadrilateral?", "How is a rhombus different from a square?"],
+          "sample_questions_hi": ["समांतर चतुर्भुज क्या है?", "चतुर्भुज का कोण योग कितना है?", "समचतुर्भुज और वर्ग में क्या अंतर है?"]
+        }
+      ]
+    },
+
+    "english": {
+      "3": [
+        {
+          "id": "nouns",
+          "name_en": "Nouns",
+          "name_hi": "संज्ञा",
+          "summary_en": "Learn what nouns are — names of people, places, animals and things.",
+          "summary_hi": "संज्ञा क्या है — व्यक्तियों, स्थानों, जानवरों और चीज़ों के नाम।",
+          "sample_questions_en": ["What is a noun?", "Give examples of proper nouns.", "What is a collective noun?"],
+          "sample_questions_hi": ["संज्ञा क्या है?", "व्यक्तिवाचक संज्ञा के उदाहरण दो।", "समूहवाचक संज्ञा क्या है?"]
+        },
+        {
+          "id": "verbs",
+          "name_en": "Verbs",
+          "name_hi": "क्रिया",
+          "summary_en": "Understand action words and how they describe what people and things do.",
+          "summary_hi": "क्रिया शब्द समझें — ये बताते हैं कि लोग और चीज़ें क्या करती हैं।",
+          "sample_questions_en": ["What is a verb?", "Give 5 examples of verbs.", "What is the difference between 'run' and 'runs'?"],
+          "sample_questions_hi": ["क्रिया क्या है?", "5 क्रिया शब्दों के उदाहरण दो।", "'run' और 'runs' में क्या अंतर है?"]
+        },
+        {
+          "id": "sentences",
+          "name_en": "Sentences",
+          "name_hi": "वाक्य",
+          "summary_en": "Learn to form complete sentences with a subject and a predicate.",
+          "summary_hi": "उद्देश्य और विधेय के साथ पूर्ण वाक्य बनाना सीखें।",
+          "sample_questions_en": ["What makes a complete sentence?", "What is the subject of a sentence?", "Make a sentence using the word 'bird'."],
+          "sample_questions_hi": ["पूर्ण वाक्य क्या होता है?", "वाक्य का उद्देश्य क्या है?", "'bird' शब्द से वाक्य बनाओ।"]
+        }
+      ],
+      "4": [
+        {
+          "id": "adjectives",
+          "name_en": "Adjectives",
+          "name_hi": "विशेषण",
+          "summary_en": "Learn how adjectives describe nouns and make writing more vivid.",
+          "summary_hi": "जानें कि विशेषण संज्ञाओं का वर्णन कैसे करते हैं और लेखन को जीवंत बनाते हैं।",
+          "sample_questions_en": ["What is an adjective?", "Find the adjective: 'The tall tree fell.'", "Give 5 adjectives."],
+          "sample_questions_hi": ["विशेषण क्या है?", "विशेषण खोजो: 'The tall tree fell.'", "5 विशेषण दो।"]
+        },
+        {
+          "id": "tenses",
+          "name_en": "Tenses",
+          "name_hi": "काल",
+          "summary_en": "Past, present and future tense with everyday examples.",
+          "summary_hi": "भूतकाल, वर्तमानकाल और भविष्यकाल — रोज़मर्रा के उदाहरणों के साथ।",
+          "sample_questions_en": ["What is past tense?", "Change to future tense: 'She eats rice.'", "What is present tense?"],
+          "sample_questions_hi": ["भूतकाल क्या है?", "भविष्यकाल में बदलो: 'She eats rice.'", "वर्तमानकाल क्या है?"]
+        },
+        {
+          "id": "punctuation",
+          "name_en": "Punctuation",
+          "name_hi": "विराम चिह्न",
+          "summary_en": "Use full stops, commas, question marks and exclamation marks correctly.",
+          "summary_hi": "पूर्ण विराम, अल्पविराम, प्रश्न चिह्न और विस्मयादिबोधक चिह्न का सही उपयोग।",
+          "sample_questions_en": ["When do we use a question mark?", "What is a comma used for?", "Punctuate: 'is ravi coming today'"],
+          "sample_questions_hi": ["प्रश्न चिह्न कब लगाते हैं?", "अल्पविराम किसलिए लगाते हैं?", "विराम चिह्न लगाओ: 'is ravi coming today'"]
+        }
+      ],
+      "5": [
+        {
+          "id": "pronouns",
+          "name_en": "Pronouns",
+          "name_hi": "सर्वनाम",
+          "summary_en": "Learn how pronouns replace nouns to avoid repetition.",
+          "summary_hi": "जानें कि सर्वनाम दोहराव से बचने के लिए संज्ञाओं की जगह कैसे लेते हैं।",
+          "sample_questions_en": ["What is a pronoun?", "Replace the noun: 'Priya ate Priya's lunch.'", "List personal pronouns."],
+          "sample_questions_hi": ["सर्वनाम क्या है?", "संज्ञा बदलो: 'Priya ate Priya's lunch.'", "व्यक्तिवाचक सर्वनाम की सूची दो।"]
+        },
+        {
+          "id": "paragraph_writing",
+          "name_en": "Paragraph Writing",
+          "name_hi": "अनुच्छेद लेखन",
+          "summary_en": "Write a clear paragraph with a topic sentence and supporting details.",
+          "summary_hi": "एक विषय वाक्य और सहायक विवरण के साथ स्पष्ट अनुच्छेद लिखें।",
+          "sample_questions_en": ["What is a topic sentence?", "How do I write a paragraph about my school?", "How many sentences should a paragraph have?"],
+          "sample_questions_hi": ["विषय वाक्य क्या है?", "अपने स्कूल के बारे में अनुच्छेद कैसे लिखें?", "एक अनुच्छेद में कितने वाक्य होने चाहिए?"]
+        },
+        {
+          "id": "comprehension",
+          "name_en": "Reading Comprehension",
+          "name_hi": "पठन बोध",
+          "summary_en": "Read a passage and answer questions to check understanding.",
+          "summary_hi": "समझ की जाँच के लिए एक गद्यांश पढ़ें और प्रश्नों के उत्तर दें।",
+          "sample_questions_en": ["How do I find the main idea of a passage?", "What is an inference?", "How do I answer comprehension questions?"],
+          "sample_questions_hi": ["गद्यांश का मुख्य विचार कैसे खोजें?", "अनुमान क्या है?", "बोध प्रश्नों के उत्तर कैसे दें?"]
+        }
+      ],
+      "6": [
+        {
+          "id": "active_passive",
+          "name_en": "Active and Passive Voice",
+          "name_hi": "कर्तृवाच्य और कर्मवाच्य",
+          "summary_en": "Change sentences from active to passive voice and understand the difference.",
+          "summary_hi": "वाक्यों को कर्तृवाच्य से कर्मवाच्य में बदलें और अंतर समझें।",
+          "sample_questions_en": ["What is active voice?", "Change to passive: 'The cat chased the mouse.'", "When do we use passive voice?"],
+          "sample_questions_hi": ["कर्तृवाच्य क्या है?", "कर्मवाच्य में बदलो: 'The cat chased the mouse.'", "कर्मवाच्य कब उपयोग करते हैं?"]
+        },
+        {
+          "id": "letter_writing",
+          "name_en": "Letter Writing",
+          "name_hi": "पत्र लेखन",
+          "summary_en": "Write formal and informal letters with the correct format.",
+          "summary_hi": "सही प्रारूप के साथ औपचारिक और अनौपचारिक पत्र लिखें।",
+          "sample_questions_en": ["How do I write a formal letter?", "What is the format of a friendly letter?", "Write a letter to your principal for leave."],
+          "sample_questions_hi": ["औपचारिक पत्र कैसे लिखें?", "मित्र को पत्र का प्रारूप क्या है?", "प्रधानाचार्य को छुट्टी के लिए पत्र लिखो।"]
+        }
+      ],
+      "7": [
+        {
+          "id": "reported_speech",
+          "name_en": "Direct and Reported Speech",
+          "name_hi": "प्रत्यक्ष और परोक्ष कथन",
+          "summary_en": "Convert direct speech to reported speech and understand the rules.",
+          "summary_hi": "प्रत्यक्ष कथन को परोक्ष कथन में बदलें और नियम समझें।",
+          "sample_questions_en": ["What is reported speech?", "Change: He said, 'I am hungry.'", "What changes when we use reported speech?"],
+          "sample_questions_hi": ["परोक्ष कथन क्या है?", "बदलो: He said, 'I am hungry.'", "परोक्ष कथन में क्या बदलता है?"]
+        },
+        {
+          "id": "essay_writing",
+          "name_en": "Essay Writing",
+          "name_hi": "निबंध लेखन",
+          "summary_en": "Write a structured essay with introduction, body and conclusion.",
+          "summary_hi": "भूमिका, मुख्य भाग और निष्कर्ष के साथ संरचित निबंध लिखें।",
+          "sample_questions_en": ["How do I structure an essay?", "Write an essay on 'My School'.", "What is a conclusion?"],
+          "sample_questions_hi": ["निबंध की संरचना कैसे करें?", "'मेरा विद्यालय' पर निबंध लिखो।", "निष्कर्ष क्या है?"]
+        }
+      ],
+      "8": [
+        {
+          "id": "clauses",
+          "name_en": "Clauses and Phrases",
+          "name_hi": "उपवाक्य और पदबंध",
+          "summary_en": "Identify and use main clauses, subordinate clauses and phrases in sentences.",
+          "summary_hi": "वाक्यों में मुख्य उपवाक्य, आश्रित उपवाक्य और पदबंध पहचानें और उपयोग करें।",
+          "sample_questions_en": ["What is a clause?", "What is a subordinate clause?", "Find the clause: 'When it rains, we stay inside.'"],
+          "sample_questions_hi": ["उपवाक्य क्या है?", "आश्रित उपवाक्य क्या है?", "उपवाक्य खोजो: 'When it rains, we stay inside.'"]
+        },
+        {
+          "id": "figures_of_speech",
+          "name_en": "Figures of Speech",
+          "name_hi": "अलंकार",
+          "summary_en": "Understand simile, metaphor, personification and alliteration.",
+          "summary_hi": "उपमा, रूपक, मानवीकरण और अनुप्रास को समझें।",
+          "sample_questions_en": ["What is a simile?", "Give an example of a metaphor.", "What is personification?"],
+          "sample_questions_hi": ["उपमा क्या है?", "रूपक का उदाहरण दो।", "मानवीकरण क्या है?"]
+        }
+      ]
+    },
+
+    "evs": {
+      "3": [
+        {
+          "id": "family_community",
+          "name_en": "Family and Community",
+          "name_hi": "परिवार और समुदाय",
+          "summary_en": "Learn about family relationships, community helpers and their roles.",
+          "summary_hi": "पारिवारिक रिश्ते, सामुदायिक सहायक और उनकी भूमिकाओं के बारे में जानें।",
+          "sample_questions_en": ["Who are community helpers?", "What does a doctor do?", "Why is family important?"],
+          "sample_questions_hi": ["सामुदायिक सहायक कौन हैं?", "डॉक्टर क्या करते हैं?", "परिवार क्यों जरूरी है?"]
+        },
+        {
+          "id": "food_we_eat",
+          "name_en": "Food We Eat",
+          "name_hi": "हम जो खाना खाते हैं",
+          "summary_en": "Learn where our food comes from and why we need different types of food.",
+          "summary_hi": "जानें कि हमारा खाना कहाँ से आता है और हमें विभिन्न प्रकार के भोजन की ज़रूरत क्यों है।",
+          "sample_questions_en": ["Where does rice come from?", "Why should we eat vegetables?", "What is a balanced meal?"],
+          "sample_questions_hi": ["चावल कहाँ से आता है?", "हमें सब्जियाँ क्यों खानी चाहिए?", "संतुलित भोजन क्या है?"]
+        }
+      ],
+      "4": [
+        {
+          "id": "water_conservation",
+          "name_en": "Water Conservation",
+          "name_hi": "जल संरक्षण",
+          "summary_en": "Why water is precious and how we can save water in daily life.",
+          "summary_hi": "पानी क्यों कीमती है और हम दैनिक जीवन में पानी कैसे बचा सकते हैं।",
+          "sample_questions_en": ["Why is water important?", "How can we save water at home?", "What is rainwater harvesting?"],
+          "sample_questions_hi": ["पानी क्यों जरूरी है?", "घर पर पानी कैसे बचाएं?", "वर्षा जल संचयन क्या है?"]
+        },
+        {
+          "id": "transport",
+          "name_en": "Transport and Communication",
+          "name_hi": "परिवहन और संचार",
+          "summary_en": "Different modes of transport and communication and how they help us.",
+          "summary_hi": "परिवहन और संचार के विभिन्न साधन और वे हमारी कैसे मदद करते हैं।",
+          "sample_questions_en": ["What are the modes of transport?", "How has communication changed?", "Why are roads important?"],
+          "sample_questions_hi": ["परिवहन के साधन क्या हैं?", "संचार कैसे बदल गया है?", "सड़कें क्यों महत्वपूर्ण हैं?"]
+        }
+      ],
+      "5": [
+        {
+          "id": "pollution",
+          "name_en": "Pollution",
+          "name_hi": "प्रदूषण",
+          "summary_en": "Learn about air, water and land pollution and how to reduce it.",
+          "summary_hi": "वायु, जल और भूमि प्रदूषण और इसे कम करने के तरीकों के बारे में जानें।",
+          "sample_questions_en": ["What is pollution?", "What causes air pollution?", "How can we reduce pollution?"],
+          "sample_questions_hi": ["प्रदूषण क्या है?", "वायु प्रदूषण के क्या कारण हैं?", "प्रदूषण कैसे कम करें?"]
+        },
+        {
+          "id": "forests",
+          "name_en": "Forests",
+          "name_hi": "वन",
+          "summary_en": "Why forests are important for wildlife, climate and human life.",
+          "summary_hi": "वन्य जीवन, जलवायु और मानव जीवन के लिए वन क्यों महत्वपूर्ण हैं।",
+          "sample_questions_en": ["Why are forests important?", "What is deforestation?", "What can we do to save forests?"],
+          "sample_questions_hi": ["वन क्यों महत्वपूर्ण हैं?", "वनों की कटाई क्या है?", "वनों को बचाने के लिए हम क्या कर सकते हैं?"]
+        },
+        {
+          "id": "natural_disasters",
+          "name_en": "Natural Disasters",
+          "name_hi": "प्राकृतिक आपदाएँ",
+          "summary_en": "Understand earthquakes, floods, droughts and how to stay safe.",
+          "summary_hi": "भूकंप, बाढ़, सूखे को समझें और सुरक्षित रहने के तरीके जानें।",
+          "sample_questions_en": ["What is an earthquake?", "What should we do during a flood?", "What causes a drought?"],
+          "sample_questions_hi": ["भूकंप क्या है?", "बाढ़ के दौरान हमें क्या करना चाहिए?", "सूखा किससे होता है?"]
+        }
+      ],
+      "6": [
+        {
+          "id": "environment_ecosystem",
+          "name_en": "Environment and Ecosystem",
+          "name_hi": "पर्यावरण और पारिस्थितिकी तंत्र",
+          "summary_en": "Learn about ecosystems, food chains and the balance of nature.",
+          "summary_hi": "पारिस्थितिकी तंत्र, खाद्य श्रृंखला और प्रकृति के संतुलन के बारे में जानें।",
+          "sample_questions_en": ["What is an ecosystem?", "What is a food chain?", "Give an example of a food chain."],
+          "sample_questions_hi": ["पारिस्थितिकी तंत्र क्या है?", "खाद्य श्रृंखला क्या है?", "खाद्य श्रृंखला का उदाहरण दो।"]
+        },
+        {
+          "id": "agriculture",
+          "name_en": "Agriculture in India",
+          "name_hi": "भारत में कृषि",
+          "summary_en": "How farming works in India — seasons, crops and irrigation.",
+          "summary_hi": "भारत में खेती कैसे होती है — ऋतुएँ, फसलें और सिंचाई।",
+          "sample_questions_en": ["What are Kharif crops?", "What is irrigation?", "Name important crops grown in India."],
+          "sample_questions_hi": ["खरीफ फसलें क्या हैं?", "सिंचाई क्या है?", "भारत में उगाई जाने वाली प्रमुख फसलें बताओ।"]
+        }
+      ],
+      "7": [
+        {
+          "id": "climate_change",
+          "name_en": "Climate Change",
+          "name_hi": "जलवायु परिवर्तन",
+          "summary_en": "Understand what climate change is, why it happens and what we can do.",
+          "summary_hi": "जलवायु परिवर्तन क्या है, यह क्यों होता है और हम क्या कर सकते हैं।",
+          "sample_questions_en": ["What is global warming?", "What is the greenhouse effect?", "How can students help reduce climate change?"],
+          "sample_questions_hi": ["वैश्विक ताप क्या है?", "ग्रीनहाउस प्रभाव क्या है?", "छात्र जलवायु परिवर्तन कम करने में कैसे मदद कर सकते हैं?"]
+        },
+        {
+          "id": "waste_management",
+          "name_en": "Waste Management",
+          "name_hi": "कचरा प्रबंधन",
+          "summary_en": "Learn about segregation, recycling and reducing waste in daily life.",
+          "summary_hi": "दैनिक जीवन में कचरे को अलग करने, पुनर्चक्रण और कम करने के बारे में जानें।",
+          "sample_questions_en": ["What is biodegradable waste?", "What are the 3 Rs?", "Why should we segregate waste?"],
+          "sample_questions_hi": ["जैव अपघटनीय कचरा क्या है?", "3 R क्या हैं?", "कचरे को अलग क्यों करें?"]
+        }
+      ],
+      "8": [
+        {
+          "id": "natural_resources",
+          "name_en": "Natural Resources",
+          "name_hi": "प्राकृतिक संसाधन",
+          "summary_en": "Renewable and non-renewable resources and sustainable use.",
+          "summary_hi": "नवीकरणीय और गैर-नवीकरणीय संसाधन और टिकाऊ उपयोग।",
+          "sample_questions_en": ["What are natural resources?", "What is a renewable resource?", "Why are fossil fuels running out?"],
+          "sample_questions_hi": ["प्राकृतिक संसाधन क्या हैं?", "नवीकरणीय संसाधन क्या है?", "जीवाश्म ईंधन क्यों खत्म हो रहे हैं?"]
+        },
+        {
+          "id": "biodiversity",
+          "name_en": "Biodiversity",
+          "name_hi": "जैव विविधता",
+          "summary_en": "Why biodiversity matters and how human activities threaten it.",
+          "summary_hi": "जैव विविधता क्यों महत्वपूर्ण है और मानव गतिविधियाँ इसे कैसे खतरे में डालती हैं।",
+          "sample_questions_en": ["What is biodiversity?", "What is an endangered species?", "Why should we protect wildlife?"],
+          "sample_questions_hi": ["जैव विविधता क्या है?", "लुप्तप्राय प्रजाति क्या है?", "हमें वन्यजीवों की रक्षा क्यों करनी चाहिए?"]
+        }
+      ]
+    }
+  },
+
+  "classes": [1, 2, 3, 4, 5, 6, 7, 8]
+}
