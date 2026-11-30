@@ -528,7 +528,7 @@ ShikshaVaani/
 
 ## 18. Credits
 
-Built with ❤️ for the **Build for Bharat** Hackathon 2026.
+Built with dedication for the **Build for Bharat** Hackathon 2026.
 
 | Component | Provider |
 |-----------|---------|
