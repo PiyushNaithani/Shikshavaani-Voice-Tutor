@@ -37,6 +37,11 @@ desktop.ini
 *.tmp
 *.bak
 
+# ── Vercel-specific files (not needed inside Docker) ─────────────────────────
+public/
+vercel.json
+api/
+
 # ── Dev-only scripts (not needed inside the container) ───────────────────────
 start.ps1
 
